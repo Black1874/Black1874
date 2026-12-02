@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-label="Black1874 — Java, distributed systems, keep learning">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a2c"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#70e0cf"/><stop offset="1" stop-color="#8daeff"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8daeff" stop-opacity=".13"/><stop offset="1" stop-color="#8daeff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d5e3ff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1440" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1190" cy="170" r="270" fill="url(#glow)"/>
+  <rect x="72" y="65" width="43" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="117" fill="#94a8c7" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">HELLO, WORLD.</text>
+  <text x="68" y="207" fill="#f0f5ff" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2">Black1874</text>
+  <text x="73" y="260" fill="#9baec9" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">JAVA · DISTRIBUTED SYSTEMS · KEEP LEARNING</text>
+  <path d="M1114 118l-62 62 62 62M1218 118l62 62-62 62M1188 102l-37 156" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+  <circle cx="1310" cy="74" r="4" fill="#70e0cf" opacity=".55"/>
+  <circle cx="1024" cy="280" r="3" fill="#8daeff" opacity=".55"/>
+  <path d="M72 306h1296" stroke="#b1c6eb" stroke-opacity=".1"/>
+</svg>
